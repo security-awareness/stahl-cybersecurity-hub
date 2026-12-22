@@ -1,6 +1,34 @@
 [
   {
-    "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "published": "2026-12-22T02:39:40+00:00"
+  },
+  {
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "published": "2026-12-22T02:28:11+00:00"
+  },
+  {
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "published": "2026-12-22T02:26:28+00:00"
+  },
+  {
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "published": "2026-12-21T23:00:16+00:00"
+  },
+  {
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
     "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
     "source": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
