@@ -1,5 +1,33 @@
 [
   {
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "published": "2026-12-22T10:05:05+00:00"
+  },
+  {
+    "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+    "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "published": "2026-12-22T09:01:11+00:00"
+  },
+  {
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "published": "2026-12-22T08:51:20+00:00"
+  },
+  {
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "published": "2026-12-22T07:33:08+00:00"
+  },
+  {
     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
     "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
     "source": "The Hacker News",
@@ -105,7 +133,7 @@
     "published": "2026-12-21T12:56:24+00:00"
   },
   {
-    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
     "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
