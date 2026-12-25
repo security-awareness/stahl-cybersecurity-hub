@@ -1,5 +1,26 @@
 [
   {
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "published": "2026-12-25T18:28:52+00:00"
+  },
+  {
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "published": "2026-12-25T17:19:21+00:00"
+  },
+  {
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "published": "2026-12-25T15:53:47+00:00"
+  },
+  {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
     "source": "BleepingComputer",
