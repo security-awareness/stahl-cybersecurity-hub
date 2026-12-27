@@ -1,5 +1,19 @@
 [
   {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "published": "2026-12-27T16:40:59+00:00"
+  },
+  {
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "published": "2026-12-27T15:37:46+00:00"
+  },
+  {
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
     "source": "BleepingComputer",
