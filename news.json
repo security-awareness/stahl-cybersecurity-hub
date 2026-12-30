@@ -1,5 +1,12 @@
 [
   {
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "published": "2026-12-29T20:36:45+00:00"
+  },
+  {
     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
     "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
     "source": "BleepingComputer",
